@@ -1,4 +1,4 @@
-/ server/src/app.js
+// server/src/app.js
 //
 // Extracted from index.js so tests (and this file) can import the
 // Express app without binding a real port — index.js now only

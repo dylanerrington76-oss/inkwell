@@ -1,5 +1,4 @@
 // server/src/middleware/error-handler.js — AFTER (fixed)
-
 export function errorHandler(err, req, res, next) {
   // A05's fix: never expose stack traces or internal error details to
   // the client in production — log them internally instead (A09, Section 5.6).
